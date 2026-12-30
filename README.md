@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vighneshpai/"><img src="https://img.shields.io/badge/LinkedIn-vighneshpai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:vighneshkartik26@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Vighnesh Pai" /></a>
 </p>
 
 ---
@@ -116,6 +117,12 @@ flowchart LR
 - [Banking-Database-SQL](https://github.com/whoopsy-pai/Banking-Database-SQL): relational banking schema and queries
 
 </details>
+
+---
+
+### 📫 Contact
+
+For engineering and collaboration conversations: [LinkedIn](https://www.linkedin.com/in/vighneshpai/) · [Email](mailto:vighneshkartik26@gmail.com) · [GitHub](https://github.com/whoopsy-pai)
 
 <!-- Footer -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="footer wave" />
