@@ -92,6 +92,20 @@ flowchart LR
 
 ---
 
+### 🎓 Certifications
+
+| | Certification | Issuer | Issued | Credential |
+|:---:|---|---|---|---|
+| <img src="assets/ibm.svg" width="22" height="22" alt="IBM logo" /> | Artificial Intelligence Fundamentals | IBM | Jan 2027 | [Verify](https://www.credly.com/badges/e70fcea8-5465-48cf-a1a8-1e1b964754c1) |
+| <img src="https://www.google.com/s2/favicons?domain=google.com&sz=64" width="22" height="22" alt="Google logo" /> | Generative AI | Google | Dec 2026 | [Verify](https://www.skills.google/public_profiles/5a6e2e7c-eafc-420f-950d-a452d1c70a05/badges/30715971) |
+| <img src="https://www.google.com/s2/favicons?domain=openai.com&sz=64" width="22" height="22" alt="OpenAI logo" /> | AI Foundations | OpenAI | Dec 2026 | [Verify](https://oaiacademy.credential.net/3fc7f0c9-66c7-44eb-9972-326184c2865b) |
+| <img src="https://www.google.com/s2/favicons?domain=anthropic.com&sz=64" width="22" height="22" alt="Anthropic logo" /> | AI Fluency: Framework and Foundations | Anthropic | Dec 2026 | [Verify](https://academy.claude.com/verify/13034290b1e60745d98ea5b689fa1ea8) |
+| <img src="https://www.google.com/s2/favicons?domain=bosch.com&sz=64" width="22" height="22" alt="Bosch logo" /> | Certified in DevOps | Bosch Global Software Technologies | Sep 2023 | Internal certification |
+| <img src="https://icon.horse/icon/nptel.ac.in" width="22" height="22" alt="NPTEL logo" /> | Natural Language Processing | NPTEL | Nov 2022 | [View](https://drive.google.com/file/d/1KciWnlRJWxdj3H6uaPYZpE622P8-iHPx/view) |
+| <img src="https://www.google.com/s2/favicons?domain=aws.amazon.com&sz=64" width="22" height="22" alt="AWS logo" /> | AWS Academy Graduate: AWS Academy Cloud Foundations | Amazon Web Services (AWS) | Jun 2022 | [Verify](https://www.credly.com/badges/6ec25825-e473-4c19-bc39-6edeeecbbd24) |
+
+---
+
 ### ⚡ Fun facts
 
 - 🧊 Some of my code is preserved in the **GitHub Arctic Code Vault**, 250 m deep in the permafrost of Svalbard. Future archaeologists, I'm sorry about the variable names.
